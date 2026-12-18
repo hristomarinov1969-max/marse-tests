@@ -1,6 +1,8 @@
-MarSe TEST 2.0.1 — uniquement dépôt marse-tests.
-Données fictives uniquement. Ne pas publier sur le dépôt principal.
-Accueil : espacement 12 px. Documents : libellés actualisés FR/BG/EN.
-Cartes : aperçu temporaire, lecture de codes-barres et OCR natif si disponible ; aucun moteur OCR autonome fourni. Pas de transmission de la photo par le gestionnaire de scan. Effacement de l’aperçu en quittant la fiche.
-Réauthentification : PRF Android si configuré, sinon mot de passe principal. À tester sur Samsung.
-Clés de stockage et manifeste inchangés. Syntaxe JS vérifiée uniquement. Sauvegarde des cartes non implémentée.
+MarSe V2.0.2 TEST — dépôt marse-tests uniquement.
+Données fictives uniquement. Ne pas publier dans mon-coffre-app.
+Interface cartes : groupes de 4 chiffres (cartes à 16 chiffres), MM/AA, scan dans le formulaire, lien Google Wallet sans transfert.
+OCR autonome NON intégré : dépendances indisponibles. Reconnaissance native éventuelle uniquement. Prévisualisation locale.
+Clés de stockage de test conservées. Empreinte : logique précédente conservée.
+Comparaison des versions corrigée pour trois nombres. La version précédente peut nécessiter une réouverture de la page.
+Syntaxe JavaScript vérifiée ; tests Android et sauvegarde des cartes restent à valider.
+Ne pas effacer les données Chrome ni désinstaller MarSe principale.
