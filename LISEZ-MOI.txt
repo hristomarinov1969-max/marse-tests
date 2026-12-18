@@ -1,8 +1,5 @@
-MarSe V2.0.2 TEST — dépôt marse-tests uniquement.
-Données fictives uniquement. Ne pas publier dans mon-coffre-app.
-Interface cartes : groupes de 4 chiffres (cartes à 16 chiffres), MM/AA, scan dans le formulaire, lien Google Wallet sans transfert.
-OCR autonome NON intégré : dépendances indisponibles. Reconnaissance native éventuelle uniquement. Prévisualisation locale.
-Clés de stockage de test conservées. Empreinte : logique précédente conservée.
-Comparaison des versions corrigée pour trois nombres. La version précédente peut nécessiter une réouverture de la page.
-Syntaxe JavaScript vérifiée ; tests Android et sauvegarde des cartes restent à valider.
-Ne pas effacer les données Chrome ni désinstaller MarSe principale.
+MarSe V2.0.3 TEST — marse-tests uniquement, données fictives.
+Photos recto/verso facultatives, rognage par quatre curseurs, rotation 90°, pastilles CVV/PIN facultatives sur recto, position par curseurs X/Y.
+Photos JPEG réduites et intégrées au coffre cartes AES-GCM existant (localStorage). Capacité limitée : en cas de quota, l'enregistrement échoue. Pas de sauvegarde cartes exportable à ce stade.
+Photos masquées en consultation, réauthentification avant affichage ou édition d'une carte avec photo. OCR et ajout Wallet non intégrés. Lien Wallet conservé.
+Clés de stockage inchangées. Ne pas effacer les données Chrome ni désinstaller MarSe principale. Tests Android non réalisés.
