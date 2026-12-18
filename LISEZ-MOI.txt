@@ -1,1 +1,6 @@
-Version TEST uniquement pour le dépôt marse-tests. Données fictives uniquement. Ne pas publier sur mon-coffre-app. Stockage et cache nommés séparément, mais origine web commune : pas de frontière de sécurité entre les deux applications. Ne pas effacer les données du navigateur.
+MarSe TEST 2.0.1 — uniquement dépôt marse-tests.
+Données fictives uniquement. Ne pas publier sur le dépôt principal.
+Accueil : espacement 12 px. Documents : libellés actualisés FR/BG/EN.
+Cartes : aperçu temporaire, lecture de codes-barres et OCR natif si disponible ; aucun moteur OCR autonome fourni. Pas de transmission de la photo par le gestionnaire de scan. Effacement de l’aperçu en quittant la fiche.
+Réauthentification : PRF Android si configuré, sinon mot de passe principal. À tester sur Samsung.
+Clés de stockage et manifeste inchangés. Syntaxe JS vérifiée uniquement. Sauvegarde des cartes non implémentée.
