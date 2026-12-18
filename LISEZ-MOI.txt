@@ -1,7 +1,7 @@
-MarSe V2.0.5 TEST — marse-tests uniquement, données fictives.
+MarSe V2.0.6 TEST — marse-tests uniquement, données fictives.
 Photos recto/verso facultatives, rognage par quatre curseurs, rotation 90°, pastilles CVV/PIN facultatives sur recto, aperçu immédiat, déplacement tactile/souris et curseurs X/Y synchronisés.
 Photos JPEG réduites et intégrées au coffre cartes AES-GCM existant (localStorage). Capacité limitée : en cas de quota, l'enregistrement échoue. Pas de sauvegarde cartes exportable à ce stade.
 Photos masquées en consultation, réauthentification avant affichage ou édition d'une carte avec photo. OCR et ajout Wallet non intégrés. Lien Wallet conservé.
 Clés de stockage inchangées. Ne pas effacer les données Chrome ni désinstaller MarSe principale. Tests Android non réalisés.
 
-V2.0.5 : recherche cartes latin/cyrillique via les fonctions existantes, sans changement des autres rubriques.
+Correction ciblée : recherche cartes latin/cyrillique, test du gestionnaire de saisie avec DOM simulé.
