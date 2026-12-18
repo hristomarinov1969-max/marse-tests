@@ -1,0 +1,24 @@
+{
+  "name": "MarSe V2 TEST",
+  "short_name": "MarSe TEST",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10283C",
+  "theme_color": "#10283C",
+  "icons": [
+    {
+      "src": "icon-192-v9-2-final.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512-v9-2-final.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "id": "./index.html"
+}

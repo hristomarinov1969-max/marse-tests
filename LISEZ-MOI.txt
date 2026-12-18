@@ -1,0 +1,1 @@
+Version TEST uniquement pour le dépôt marse-tests. Données fictives uniquement. Ne pas publier sur mon-coffre-app. Stockage et cache nommés séparément, mais origine web commune : pas de frontière de sécurité entre les deux applications. Ne pas effacer les données du navigateur.
